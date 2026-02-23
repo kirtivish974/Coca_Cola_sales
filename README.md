@@ -1,4 +1,5 @@
 #📊 Coca-Cola Sales Analysis Project
+
 ##📌 Project Overview
 
 This project presents an exploratory data analysis (EDA) of a multi-brand beverage sales dataset inspired by operations of The Coca-Cola Company.
